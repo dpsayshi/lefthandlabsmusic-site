@@ -175,3 +175,18 @@ footer.site .tm{color:var(--dim);font-size:.78rem}
 .kit-subhead{font-family:inherit;font-size:1.02rem;font-weight:700;color:var(--ash);margin:.15em 0 0.85em;letter-spacing:.01em}
 .related{margin:16px 0 0;color:var(--ash)}
 .related a{color:var(--bone)}
+
+/* Groove packs (draft 2026-12-02) */
+.match-grooves{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-top:22px}
+.match-grooves h3{color:var(--ember);margin:0 0 .45em}
+.match-grooves p{margin:0 0 .8em;color:var(--ash);font-size:.92rem}
+.match-grooves .btn{margin-top:2px}
+.tracks{display:grid;gap:16px;margin-top:14px}
+.track{margin:0}
+.track figcaption{color:var(--bone);font-size:.92rem;font-weight:700;margin:0 0 6px;line-height:1.35}
+.track audio{width:100%;display:block}
+.disclosure{margin-top:1.4em;color:var(--ash);font-size:.92rem}
+.disclosure p{margin:.5em 0}
+.pack-buy-note .ph{display:inline-block;margin-top:8px;word-break:break-all}
+.grooves-menu{margin-top:24px}
+@media (min-width:800px){.grooves-menu{grid-template-columns:1fr 1fr}}
