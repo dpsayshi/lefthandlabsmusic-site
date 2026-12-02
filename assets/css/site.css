@@ -170,3 +170,8 @@ footer.site .tm{color:var(--dim);font-size:.78rem}
 @media (min-width:800px){.kit.bundle img{aspect-ratio:4/1}}
 .hero h1.page{text-shadow:none}
 .prose{overflow-wrap:anywhere}
+
+/* SEO Dec 2: visible search-phrase subhead on kit pages; guide typography uses existing .prose */
+.kit-subhead{font-family:inherit;font-size:1.02rem;font-weight:700;color:var(--ash);margin:.15em 0 0.85em;letter-spacing:.01em}
+.related{margin:16px 0 0;color:var(--ash)}
+.related a{color:var(--bone)}
