@@ -193,3 +193,11 @@ footer.site .tm{color:var(--dim);font-size:.78rem}
 .pack-buy-note .ph{display:inline-block;margin-top:8px;word-break:break-all}
 .grooves-menu{margin-top:24px}
 @media (min-width:800px){.grooves-menu{grid-template-columns:1fr 1fr}}
+
+/* Funnel upsell lines (Dec 27) */
+.buy-upsell{margin-top:12px}
+.buy-upsell a{font-weight:600}
+.confirm-upsell{max-width:36em;margin:26px auto 0;padding:14px 18px;border:1px solid var(--line);border-radius:10px;background:var(--panel);text-align:left}
+.confirm-upsell p{margin:0;color:var(--ash);font-size:.95rem}
+.center code{word-break:break-all}
+.center a[href^="mailto:"]{overflow-wrap:anywhere}
