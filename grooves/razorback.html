@@ -36,13 +36,51 @@
     "price": "5.99",
     "priceCurrency": "USD",
     "availability": "https://schema.org/InStock",
-    "itemCondition": "https://schema.org/NewCondition"
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Left Hand Labs Music"
+    },
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": "0",
+        "currency": "USD"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "US"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "US",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 14,
+      "returnFees": "https://schema.org/FreeReturn",
+      "merchantReturnLink": "https://lefthandlabsmusic.com/returns.html"
+    }
   }
 }
 </script>
 </head>
 <body>
-<!-- Draft 2026-12-11. Staged for the Dec 15 site update; do not push or publish until approved. -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
@@ -68,7 +106,7 @@
       <span class="price" aria-label="Price">$5.99</span>
       <a class="btn block" href="https://buy.polar.sh/polar_cl_nfdlKAtwHTkiwow0pIr16vCsolz3HYejhJqpw0zxNYB" data-kit="razorback-grooves">Buy Razorback Grooves</a>
     </div>
-    <p class="fine pack-buy-note">$5.99, one-time purchase. Secure checkout by Polar. Instant download. MIDI only. No sounds are included.</p>
+    <p class="fine pack-buy-note">$5.99, one-time purchase. Secure checkout by Polar, the Merchant of Record (opens on buy.polar.sh). Instant digital download. Digital product, no physical shipment ($0 shipping). MIDI only. No sounds are included. <a href="../returns.html">14-day refunds</a>.</p>
   </div>
 </section>
 <section>
@@ -133,7 +171,7 @@
     <img src="../assets/img/lhl-logo-256.jpg" alt="Left Hand Labs Music logo" width="100" height="56" loading="lazy">
     <div>
       <p><strong style="color:var(--bone)">Left Hand Labs Music</strong> &middot; One-person audio plugins from Minnesota &middot; <a href="mailto:hello@lefthandlabsmusic.com">hello@lefthandlabsmusic.com</a></p>
-      <p class="links"><a href="../free/">Free plugin</a><a href="../kits/">Drum kits</a><a href="../grooves/">Grooves</a><a href="../index.html#news">Newsletter</a><a href="../guides/doom-drum-sound.html">Guides</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../credits.html">Credits</a><a href="../privacy.html">Privacy</a><a href="../returns.html">Returns</a><a href="../contact.html">Contact</a></p>
+      <p class="links"><a href="../free/">Free plugin</a><a href="../kits/">Drum kits</a><a href="../grooves/">Grooves</a><a href="../index.html#news">Newsletter</a><a href="../guides/doom-drum-sound.html">Guides</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a><a href="../credits.html">Credits</a><a href="../privacy.html">Privacy</a><a href="../returns.html">Returns</a><a href="../terms.html">Terms</a><a href="../contact.html">Contact</a></p>
       <p>&copy; 2026 Left Hand Labs Music</p>
       <p class="tm">VST is a registered trademark of Steinberg Media Technologies GmbH. Left Hand Labs Music is not affiliated with Steinberg.</p>
     </div>
